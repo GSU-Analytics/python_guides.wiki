@@ -7,7 +7,7 @@ You can search the Wiki via the Pages drop-down menu on the right. The menu bar 
 ## Quick links
 
 - [Python Environment Setup](Python-Environment-Setup)
-- [GSU Public Python Packages](https://github.com/GSU-Analytics/python_guides/wiki/GSU-Public-Python-Packages)
+- [GSU Public Python Packages](GSU-Public-Python-Packages)
 
 ## Contributions
 
