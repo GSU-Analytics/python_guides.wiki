@@ -1,4 +1,4 @@
-# Python Guides - Home
+# Python Guides
 
 Welcome to the **Python Guides** wiki! This site contains detailed instructions and resources for setting up and working with Python, particularly in a Windows environment. You’ll find guides on setting up Python development environments, using Miniconda, managing Git, and more. As we continue to expand, additional Python-related how-tos and a list of custom Python repositories will be added.
 
