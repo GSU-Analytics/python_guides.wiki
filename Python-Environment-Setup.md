@@ -1,5 +1,3 @@
-# Python Environment Setup
-
 In this guide, you'll learn how to set up a development environment for Python using Miniconda, Git, and Visual Studio Code on a Windows machine. Additionally, you'll find instructions on using the Windows command line to manage your development environment. Ensure that you follow the steps below to download, install, and configure the necessary software.
 
 ## Downloads

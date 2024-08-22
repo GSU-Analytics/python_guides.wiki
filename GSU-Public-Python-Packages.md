@@ -1,5 +1,3 @@
-# GSU Public Python Packages
-
 Below is a list of Python packages developed and maintained by the GSU Analytics team. These packages are publicly available on GitHub. Contributions and feedback are welcome! Contact ikerson@gsu.edu for more information.
 
 - **[lightoracle](https://github.com/GSU-Analytics/lightoracle)**  
